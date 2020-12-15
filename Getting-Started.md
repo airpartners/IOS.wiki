@@ -12,10 +12,6 @@ The team has access to a MacBook for work on the iOS app. The local password to 
 Note that the power cable can be a little finnicky when trying to get the laptop to charge.
 
 ## Deploying to Testflight
+The [iOS Native Development Documentation and Tips document](https://docs.google.com/document/d/13fsSqqg3KoGWxbPyZ-JqVu48GwJGamNN5JnBMMXxG5Q/edit?usp=sharing) has a section with information about tutorials and resources that are useful for deploying to testflight. 
 
-
-we dont have encrypted data
-minimum ios version is currently 13
-generate certificates on the deiv
-icon 
-version number
+In general, this [tutorial](https://www.raywenderlich.com/119-how-to-submit-an-app-to-apple-from-no-account-to-app-store-part-2) covers all of the steps necessary to deploy to Testflight. Note that the minimum iOS version the app currently supports is version 13 because of dependencies associated with some of the UI features - these should hopefully be modifiable if we need to support earlier versions of iOS. There are certificates available in the team google drive if your computer does not have them already, or you can create them manually on the device (this might be easier for new devices). You will also need to manually add the icons to the application before pushing it to Testflight - the [icon files are available in the google drive](https://drive.google.com/drive/folders/1xNUqrQFroG6l8VnmEQEJawzmNfCmfXng?usp=sharing). Be sure to increment the version number (probably by .01 for smaller changes, .1 for larger changes, and 1 for major updates), and note that we don't have any encrypted user data. After uploading and verifying the app with Testflight, you can go ahead and publish the update so testers can check out the changes. 
