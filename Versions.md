@@ -2,8 +2,12 @@ This page tracks all of the versions of the Air Partners iOS app. Ideally, follo
 
 ***
 **Version 1.2.0**: Pushed in January 2021 to solve [version number conflict](https://github.com/airpartners/IOS/issues/5) and push functionality originally in version 1.0.2 to users.
+
 **Version 1.1.0**: Pushed in summer 2020 with initial web page display and iOS compatibility features.
+
 **Version 1.0.2**: Pushed in fall 2020 with navigation bar support
+
 **Version 1.0.1**: Pushed in summer 2020 with initial web page display and iOS compatibility features.
+
 **Version 1.0.0**: Pushed in summer 2020 with initial web page display and iOS compatibility features.
 
