@@ -1,4 +1,4 @@
-# Getting Started (last updated in December 2020)
+# Getting Started (last updated in January 2021)
 ## Development
 To modify and test the iOS application, you will need access to an apple computer that has xcode installed on it. From there, you can go ahead and clone this repository and modify and test the app as needed. If you don't have an apple device to test with, xcode supports testing in simulation. 
 
