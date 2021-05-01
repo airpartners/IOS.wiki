@@ -12,3 +12,6 @@ Note that the power cable can be a little finnicky when trying to get the laptop
 
 ## Testing the App with a Local Page
 To test using a local build of the app (instead of the [official and live AQ Web Client](https://airpartners-ade.web.app/)), modify the [line specifying the web page to pull from](https://github.com/airpartners/IOS/blob/1d2784f90fc74e610f571c2a0cc58f9014c5fa9f/EBAirQuality/ViewController.swift#L75) to the local version's URL. You may need to specify the port number or otherwise modify your local setup if you have any issues with the simulator accessing localhost, but it should generally work as expected.
+
+## Adding Links to the Navbar
+A very common iOS task requires adding links to new pages and removing stale pages from the navigation bar. Adding and removing links to named pages of the web app requires modifying two sections of the ViewController page. See this [PR](https://github.com/airpartners/IOS/pull/12) for an example.
